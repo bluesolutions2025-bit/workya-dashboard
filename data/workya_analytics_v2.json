@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T08:41:01Z",
+    "generated_at": "2026-12-04T15:39:53Z",
     "timezone": "UTC",
     "schema_version": "4.2.0",
     "data_range": {
       "first_app": "2025-12-04",
-      "last_app": "2026-12-02"
+      "last_app": "2026-12-03"
     },
     "source_counts": {
-      "applications": 960,
-      "activity_logs": 2783,
+      "applications": 967,
+      "activity_logs": 2793,
       "jobs": 73,
       "clients": 31,
       "meta_ad_daily": 188
@@ -22,69 +22,69 @@
     ]
   },
   "resumen_ejecutivo": {
-    "total_historico": 960,
+    "total_historico": 967,
     "working_stage_total": 395,
     "ingresos_con_fecha_total": 424,
     "kpis_conversion": {
-      "presentados_cliente_total": 719,
-      "pending_decision_sent": 160,
-      "presentados_finalizados": 559,
-      "tasa_presentacion_pct": 74.9,
+      "presentados_cliente_total": 722,
+      "pending_decision_sent": 161,
+      "presentados_finalizados": 561,
+      "tasa_presentacion_pct": 74.7,
       "incorporados_total": 395,
-      "tasa_incorporacion_pct": 54.9,
-      "tasa_incorporacion_finalizada_pct": 70.7,
+      "tasa_incorporacion_pct": 54.7,
+      "tasa_incorporacion_finalizada_pct": 70.4,
       "nota_metodologia": "Presentados = snapshot etapa_actual in {sent,working,not_arriving,not_selected}. NO es conteo histórico de eventos de entrega — usa etapa actual como proxy. tasa_incorporacion incluye 'sent' pendientes; tasa_incorporacion_finalizada los excluye.",
       "nota_cobertura_stage_history": "stage_history cubre ~75.7% de apps. 3 apps están en etapas activas pero previamente pasaron por 'sent' (no contadas — impacto negligible)."
     },
     "periodos": {
       "7d": {
-        "nuevos_aplicantes": 22,
-        "pipeline_activo": 398,
+        "nuevos_aplicantes": 24,
+        "pipeline_activo": 402,
         "ingresos_con_fecha": 1,
-        "not_selected": 0,
-        "not_arriving": 0,
+        "not_selected": 1,
+        "not_arriving": 1,
         "sin_owner": 1,
-        "sin_fuente": 22,
+        "sin_fuente": 24,
         "sin_job": 0
       },
       "30d": {
-        "nuevos_aplicantes": 137,
-        "pipeline_activo": 398,
+        "nuevos_aplicantes": 133,
+        "pipeline_activo": 402,
         "ingresos_con_fecha": 30,
-        "not_selected": 3,
-        "not_arriving": 3,
-        "sin_owner": 12,
-        "sin_fuente": 96,
+        "not_selected": 4,
+        "not_arriving": 4,
+        "sin_owner": 9,
+        "sin_fuente": 94,
         "sin_job": 0
       },
       "60d": {
-        "nuevos_aplicantes": 236,
-        "pipeline_activo": 398,
+        "nuevos_aplicantes": 242,
+        "pipeline_activo": 402,
         "ingresos_con_fecha": 61,
-        "not_selected": 5,
-        "not_arriving": 9,
+        "not_selected": 6,
+        "not_arriving": 10,
         "sin_owner": 20,
-        "sin_fuente": 155,
+        "sin_fuente": 162,
         "sin_job": 0
       },
       "90d": {
-        "nuevos_aplicantes": 334,
-        "pipeline_activo": 398,
-        "ingresos_con_fecha": 86,
-        "not_selected": 5,
-        "not_arriving": 13,
+        "nuevos_aplicantes": 338,
+        "pipeline_activo": 402,
+        "ingresos_con_fecha": 80,
+        "not_selected": 6,
+        "not_arriving": 14,
         "sin_owner": 21,
-        "sin_fuente": 189,
+        "sin_fuente": 195,
         "sin_job": 0
       },
       "historico": {
-        "nuevos_aplicantes": 960,
-        "pipeline_activo": 398,
+        "nuevos_aplicantes": 967,
+        "pipeline_activo": 402,
         "ingresos_con_fecha": 424,
-        "not_selected": 78,
-        "not_arriving": 86,
+        "not_selected": 79,
+        "not_arriving": 87,
         "sin_owner": 21,
-        "sin_fuente": 214,
+        "sin_fuente": 221,
         "sin_job": 2
       }
     }
@@ -106,10 +106,6 @@
     "nota": "aplicantes usa created_at; ingresos usa started_working_at. NUNCA mezclados.",
     "diario": {
       "aplicantes": [
-        {
-          "fecha": "2026-11-04",
-          "total": 11
-        },
         {
           "fecha": "2026-11-05",
           "total": 5
@@ -224,14 +220,14 @@
         },
         {
           "fecha": "2026-12-03",
+          "total": 7
+        },
+        {
+          "fecha": "2026-12-04",
           "total": 0
         }
       ],
       "ingresos": [
-        {
-          "fecha": "2026-11-04",
-          "total": 0
-        },
         {
           "fecha": "2026-11-05",
           "total": 2
@@ -346,6 +342,10 @@
         },
         {
           "fecha": "2026-12-03",
+          "total": 0
+        },
+        {
+          "fecha": "2026-12-04",
           "total": 0
         }
       ],
@@ -565,7 +565,7 @@
         },
         {
           "semana": "2026-W49",
-          "total": 9
+          "total": 16
         }
       ],
       "ingresos": [
@@ -831,7 +831,7 @@
         },
         {
           "mes": "2026-12",
-          "total": 6
+          "total": 13
         }
       ],
       "ingresos": [
@@ -898,23 +898,23 @@
     "nota": "Funnel reconstruido desde activity_logs (stage_change events). started_working_at se usa para la llegada a 'working' cuando está disponible. Etapas legacy (selected, rejected) están mapeadas en calidad_datos.",
     "stage_mapping": {
       "activo": [
-        "contacting",
         "sent",
-        "interview",
-        "new"
+        "new",
+        "contacting",
+        "interview"
       ],
       "positivo": [
         "working"
       ],
       "negativo": [
-        "not_arriving",
-        "not_selected"
+        "not_selected",
+        "not_arriving"
       ],
       "legacy": [
-        "in_process",
-        "rejected",
         "selected",
-        "reviewing"
+        "rejected",
+        "reviewing",
+        "in_process"
       ]
     },
     "transiciones": [
@@ -923,7 +923,7 @@
         "from_stage": "new",
         "to_stage": "contacting",
         "candidatos_con_ambas_fechas": 17,
-        "alcanzaron_from": 960,
+        "alcanzaron_from": 967,
         "alcanzaron_to": 17,
         "conversion": 1.8,
         "mediana_dias": 6,
@@ -949,9 +949,9 @@
         "from_stage": "new",
         "to_stage": "interview",
         "candidatos_con_ambas_fechas": 152,
-        "alcanzaron_from": 960,
+        "alcanzaron_from": 967,
         "alcanzaron_to": 152,
-        "conversion": 15.8,
+        "conversion": 15.7,
         "mediana_dias": 2.0,
         "promedio_dias": 9.3,
         "cobertura_suficiente": true,
@@ -963,8 +963,8 @@
         "to_stage": "sent",
         "candidatos_con_ambas_fechas": 6,
         "alcanzaron_from": 152,
-        "alcanzaron_to": 53,
-        "conversion": 34.9,
+        "alcanzaron_to": 54,
+        "conversion": 35.5,
         "mediana_dias": 1.5,
         "promedio_dias": 3.8,
         "cobertura_suficiente": false,
@@ -975,63 +975,63 @@
         "from_stage": "sent",
         "to_stage": "working",
         "candidatos_con_ambas_fechas": 12,
-        "alcanzaron_from": 53,
+        "alcanzaron_from": 54,
         "alcanzaron_to": 425,
         "conversion": null,
         "mediana_dias": 6.5,
         "promedio_dias": 10.4,
         "cobertura_suficiente": false,
-        "nota": "from_stage 'sent' se omite frecuentemente — reached_from(53) < reached_to(425). Esta etapa no es un punto de paso universal en el pipeline."
+        "nota": "from_stage 'sent' se omite frecuentemente — reached_from(54) < reached_to(425). Esta etapa no es un punto de paso universal en el pipeline."
       }
     ]
   },
   "cohortes": {
     "metodologia": "Per-candidato: elegible si (now - created_at).days ≥ N días. Convertido si started_working_at dentro de N días de created_at. Denominador excluye candidatos creados hace menos de N días. KPI global calculado directamente — no requiere cohort 'maduro'.",
     "kpi_tasa_colocacion_30d": {
-      "valor": 39.1,
-      "numerador": 322,
-      "denominador": 823,
-      "too_recent": 137,
+      "valor": 38.8,
+      "numerador": 324,
+      "denominador": 834,
+      "too_recent": 133,
       "sin_created_at": 0,
       "label": "Tasa de Colocación a 30 Días",
-      "nota": "137 candidatos excluidos — creados hace <30 días."
+      "nota": "133 candidatos excluidos — creados hace <30 días."
     },
     "kpi_por_ventana": {
       "7d": {
-        "valor": 18.6,
+        "valor": 18.5,
         "numerador": 174,
-        "denominador": 938,
-        "too_recent": 22,
+        "denominador": 943,
+        "too_recent": 24,
         "sin_created_at": 0,
         "label": "Tasa de Colocación a 7 Días",
-        "nota": "22 candidatos excluidos — creados hace <7 días."
+        "nota": "24 candidatos excluidos — creados hace <7 días."
       },
       "14d": {
-        "valor": 28.7,
+        "valor": 28.4,
         "numerador": 260,
-        "denominador": 905,
-        "too_recent": 55,
+        "denominador": 916,
+        "too_recent": 51,
         "sin_created_at": 0,
         "label": "Tasa de Colocación a 14 Días",
-        "nota": "55 candidatos excluidos — creados hace <14 días."
+        "nota": "51 candidatos excluidos — creados hace <14 días."
       },
       "30d": {
-        "valor": 39.1,
-        "numerador": 322,
-        "denominador": 823,
-        "too_recent": 137,
+        "valor": 38.8,
+        "numerador": 324,
+        "denominador": 834,
+        "too_recent": 133,
         "sin_created_at": 0,
         "label": "Tasa de Colocación a 30 Días",
-        "nota": "137 candidatos excluidos — creados hace <30 días."
+        "nota": "133 candidatos excluidos — creados hace <30 días."
       },
       "60d": {
-        "valor": 43.8,
-        "numerador": 317,
-        "denominador": 724,
-        "too_recent": 236,
+        "valor": 43.9,
+        "numerador": 318,
+        "denominador": 725,
+        "too_recent": 242,
         "sin_created_at": 0,
         "label": "Tasa de Colocación a 60 Días",
-        "nota": "236 candidatos excluidos — creados hace <60 días."
+        "nota": "242 candidatos excluidos — creados hace <60 días."
       }
     },
     "por_cohorte": [
@@ -1456,11 +1456,11 @@
           },
           "60d": {
             "label": "Conversión 60 días",
-            "eligible": 7,
-            "too_recent": 92,
-            "convertidos": 3,
-            "tasa": 42.9,
-            "nota": "92 candidatos excluidos — ventana de 60d aún abierta"
+            "eligible": 8,
+            "too_recent": 91,
+            "convertidos": 4,
+            "tasa": 50.0,
+            "nota": "91 candidatos excluidos — ventana de 60d aún abierta"
           }
         }
       },
@@ -1471,27 +1471,27 @@
         "ventanas": {
           "7d": {
             "label": "Conversión 7 días",
-            "eligible": 122,
-            "too_recent": 16,
+            "eligible": 127,
+            "too_recent": 11,
             "convertidos": 10,
-            "tasa": 8.2,
-            "nota": "16 candidatos excluidos — ventana de 7d aún abierta"
+            "tasa": 7.9,
+            "nota": "11 candidatos excluidos — ventana de 7d aún abierta"
           },
           "14d": {
             "label": "Conversión 14 días",
-            "eligible": 89,
-            "too_recent": 49,
+            "eligible": 100,
+            "too_recent": 38,
             "convertidos": 13,
-            "tasa": 14.6,
-            "nota": "49 candidatos excluidos — ventana de 14d aún abierta"
+            "tasa": 13.0,
+            "nota": "38 candidatos excluidos — ventana de 14d aún abierta"
           },
           "30d": {
             "label": "Conversión 30 días",
-            "eligible": 7,
-            "too_recent": 131,
-            "convertidos": 2,
-            "tasa": 28.6,
-            "nota": "131 candidatos excluidos — ventana de 30d aún abierta"
+            "eligible": 18,
+            "too_recent": 120,
+            "convertidos": 4,
+            "tasa": 22.2,
+            "nota": "120 candidatos excluidos — ventana de 30d aún abierta"
           },
           "60d": {
             "label": "Conversión 60 días",
@@ -1505,68 +1505,68 @@
       },
       {
         "cohorte": "2026-12",
-        "total_aplicantes": 6,
+        "total_aplicantes": 13,
         "muestra_suficiente": true,
         "ventanas": {
           "7d": {
             "label": "Conversión 7 días",
             "eligible": 0,
-            "too_recent": 6,
+            "too_recent": 13,
             "convertidos": 0,
             "tasa": null,
-            "nota": "6 candidatos excluidos — ventana de 7d aún abierta"
+            "nota": "13 candidatos excluidos — ventana de 7d aún abierta"
           },
           "14d": {
             "label": "Conversión 14 días",
             "eligible": 0,
-            "too_recent": 6,
+            "too_recent": 13,
             "convertidos": 0,
             "tasa": null,
-            "nota": "6 candidatos excluidos — ventana de 14d aún abierta"
+            "nota": "13 candidatos excluidos — ventana de 14d aún abierta"
           },
           "30d": {
             "label": "Conversión 30 días",
             "eligible": 0,
-            "too_recent": 6,
+            "too_recent": 13,
             "convertidos": 0,
             "tasa": null,
-            "nota": "6 candidatos excluidos — ventana de 30d aún abierta"
+            "nota": "13 candidatos excluidos — ventana de 30d aún abierta"
           },
           "60d": {
             "label": "Conversión 60 días",
             "eligible": 0,
-            "too_recent": 6,
+            "too_recent": 13,
             "convertidos": 0,
             "tasa": null,
-            "nota": "6 candidatos excluidos — ventana de 60d aún abierta"
+            "nota": "13 candidatos excluidos — ventana de 60d aún abierta"
           }
         }
       }
     ]
   },
   "pipeline": {
-    "total_activo": 398,
+    "total_activo": 402,
     "total_working": 395,
-    "total_cerrado_negativo": 164,
+    "total_cerrado_negativo": 166,
     "por_stage": {
+      "sent": 161,
+      "new": 138,
       "contacting": 3,
-      "sent": 160,
       "interview": 100,
-      "new": 135,
       "working": 395,
-      "not_selected": 78,
-      "not_arriving": 86,
-      "other": 3
+      "not_selected": 79,
+      "not_arriving": 87,
+      "other": 4
     },
     "por_reclutadora": {
       "14e15932-1b87-4548-86a7-8af284db93ef": {
         "nombre_display": "Dora",
-        "activo": 157,
+        "activo": 158,
         "working": 334
       },
       "280fbee7-41ac-4c64-9820-bc587bcc47c6": {
         "nombre_display": "Sofia",
-        "activo": 155,
+        "activo": 158,
         "working": 36
       },
       "188d78c7-17f4-49a0-acda-96e79277bd84": {
@@ -1576,7 +1576,7 @@
       },
       "f508e98a-921a-4ba3-8218-e2a1fc39eb9e": {
         "nombre_display": "Sidivan",
-        "activo": 32,
+        "activo": 33,
         "working": 15
       },
       "9090a6fb-d6f2-4511-8a44-0c507c582911": {
@@ -1586,46 +1586,46 @@
       }
     },
     "aging_desde_creacion": {
-      "0-1d": 5,
-      "2-3d": 4,
-      "4-7d": 19,
-      "8-14d": 33,
-      "15-30d": 53,
-      "30+d": 284
+      "0-1d": 8,
+      "2-3d": 5,
+      "4-7d": 13,
+      "8-14d": 27,
+      "15-30d": 63,
+      "30+d": 286
     },
     "aging_desde_ultimo_cambio_stage": {
-      "0-1d": 7,
-      "2-3d": 3,
-      "4-7d": 23,
-      "8-14d": 34,
-      "15-30d": 55,
-      "30+d": 276
+      "0-1d": 9,
+      "2-3d": 6,
+      "4-7d": 21,
+      "8-14d": 21,
+      "15-30d": 68,
+      "30+d": 277
     },
     "aging_sin_fecha": 0,
-    "aging_nota": "aging_desde_ultimo_cambio_stage usa last stage_change de activity_logs; si no hay log, usa created_at como proxy. sum(buckets) + aging_sin_fecha = 398 (debe = total_activo).",
+    "aging_nota": "aging_desde_ultimo_cambio_stage usa last stage_change de activity_logs; si no hay log, usa created_at como proxy. sum(buckets) + aging_sin_fecha = 402 (debe = total_activo).",
     "pipeline_estancado": {
       "7+d": {
-        "cantidad": 366,
-        "pct": 92.0
+        "cantidad": 380,
+        "pct": 94.5
       },
       "14+d": {
-        "cantidad": 344,
-        "pct": 86.4
+        "cantidad": 352,
+        "pct": 87.6
       },
       "30+d": {
-        "cantidad": 277,
-        "pct": 69.6,
+        "cantidad": 281,
+        "pct": 69.9,
         "con_log": 102,
-        "fallback_created_at": 175,
-        "nota_diferencia": "De los 277 estancados >30d: 102 tienen stage_change log confirmado; 175 usan created_at como proxy (sin stage_change log). La alerta pipeline_30d_plus solo cuenta los 102 con log confirmado."
+        "fallback_created_at": 179,
+        "nota_diferencia": "De los 281 estancados >30d: 102 tienen stage_change log confirmado; 179 usan created_at como proxy (sin stage_change log). La alerta pipeline_30d_plus solo cuenta los 102 con log confirmado."
       }
     },
     "pipeline_estancado_por_reclutadora": {
       "14e15932-1b87-4548-86a7-8af284db93ef": {
         "nombre_display": "Dora",
-        "activo_total": 157,
+        "activo_total": 158,
         "estancado_30d": 112,
-        "pct_estancado": 71.3
+        "pct_estancado": 70.9
       },
       "adea7407-657f-4cee-83a6-5d4447e51ceb": {
         "nombre_display": "Director",
@@ -1635,9 +1635,9 @@
       },
       "280fbee7-41ac-4c64-9820-bc587bcc47c6": {
         "nombre_display": "Sofia",
-        "activo_total": 155,
-        "estancado_30d": 133,
-        "pct_estancado": 85.8
+        "activo_total": 158,
+        "estancado_30d": 134,
+        "pct_estancado": 84.8
       },
       "188d78c7-17f4-49a0-acda-96e79277bd84": {
         "nombre_display": "Natallia",
@@ -1653,9 +1653,9 @@
       },
       "f508e98a-921a-4ba3-8218-e2a1fc39eb9e": {
         "nombre_display": "Sidivan",
-        "activo_total": 32,
+        "activo_total": 33,
         "estancado_30d": 1,
-        "pct_estancado": 3.1
+        "pct_estancado": 3.0
       }
     }
   },
@@ -1668,14 +1668,14 @@
       "7d": 1,
       "30d": 30,
       "60d": 61,
-      "90d": 86,
-      "historico_90d_mas": 338
+      "90d": 80,
+      "historico_90d_mas": 344
     },
     "por_periodo_activo": {
       "7d": 1,
       "30d": 29,
       "60d": 60,
-      "90d": 85
+      "90d": 79
     },
     "nota": "Solo usar started_working_at para ingresos por período. NUNCA solo pipeline_stage=working.",
     "nota_activo": "por_periodo_activo cuenta solo apps con started_working_at en ventana Y stage=working actualmente."
@@ -1690,8 +1690,8 @@
       "incorporacion": "2026-03-01",
       "primera_actividad": "2026-03-05",
       "ultima_actividad": "2026-12-01",
-      "cartera_total": 612,
-      "pipeline_activo": 157,
+      "cartera_total": 613,
+      "pipeline_activo": 158,
       "working_asignado": 334,
       "not_selected": 50,
       "not_arriving": 71,
@@ -1710,9 +1710,9 @@
       },
       "performance": {
         "tasa_colocacion_30d": {
-          "valor": 56.4,
-          "numerador": 315,
-          "denominador": 559,
+          "valor": 56.5,
+          "numerador": 317,
+          "denominador": 561,
           "muestra_suficiente": true,
           "muestra_minima": 15,
           "nota": null
@@ -1729,16 +1729,16 @@
       "roster_actual": true,
       "incorporacion": "2026-03-01",
       "primera_actividad": "2026-03-01",
-      "ultima_actividad": "2026-12-02",
-      "cartera_total": 228,
-      "pipeline_activo": 155,
+      "ultima_actividad": "2026-12-03",
+      "cartera_total": 231,
+      "pipeline_activo": 158,
       "working_asignado": 36,
       "not_selected": 28,
       "not_arriving": 9,
       "periodo_30d": {
         "apps_tocadas": 38,
         "cambios_stage": 0,
-        "total_acciones": 65,
+        "total_acciones": 66,
         "entrevistas_30d": 0,
         "enviados_30d": 0,
         "ingresos_30d": 7
@@ -1752,7 +1752,7 @@
         "tasa_colocacion_30d": {
           "valor": 14.9,
           "numerador": 30,
-          "denominador": 201,
+          "denominador": 202,
           "muestra_suficiente": true,
           "muestra_minima": 15,
           "nota": null
@@ -1810,15 +1810,15 @@
       "incorporacion": "2026-09-21",
       "primera_actividad": "2026-10-14",
       "ultima_actividad": "2026-12-01",
-      "cartera_total": 49,
-      "pipeline_activo": 32,
+      "cartera_total": 50,
+      "pipeline_activo": 33,
       "working_asignado": 15,
       "not_selected": 0,
       "not_arriving": 2,
       "periodo_30d": {
         "apps_tocadas": 44,
         "cambios_stage": 70,
-        "total_acciones": 111,
+        "total_acciones": 106,
         "entrevistas_30d": 0,
         "enviados_30d": 31,
         "ingresos_30d": 12
@@ -1830,15 +1830,15 @@
       },
       "performance": {
         "tasa_colocacion_30d": {
-          "valor": 57.1,
+          "valor": 46.2,
           "numerador": 12,
-          "denominador": 21,
+          "denominador": 26,
           "muestra_suficiente": true,
           "muestra_minima": 15,
           "nota": null
         },
         "mediana_dias_hasta_ingreso": 13,
-        "not_arriving_rate": 4.1
+        "not_arriving_rate": 4.0
       }
     },
     "9090a6fb-d6f2-4511-8a44-0c507c582911": {
@@ -1897,9 +1897,9 @@
         "not_selected": 29,
         "mediana_dias_hasta_ingreso": 9.0,
         "tasa_colocacion_30d": {
-          "valor": 59.4,
-          "numerador": 265,
-          "denominador": 446,
+          "valor": 59.5,
+          "numerador": 266,
+          "denominador": 447,
           "muestra_suficiente": true
         }
       },
@@ -1907,16 +1907,16 @@
         "canal": "sin_fuente",
         "label": "Sin fuente",
         "tipo": "desconocido",
-        "aplicantes": 214,
-        "activos": 179,
+        "aplicantes": 221,
+        "activos": 183,
         "working": 27,
-        "not_arriving": 5,
-        "not_selected": 0,
+        "not_arriving": 6,
+        "not_selected": 1,
         "mediana_dias_hasta_ingreso": 9,
         "tasa_colocacion_30d": {
-          "valor": 16.1,
+          "valor": 15.0,
           "numerador": 19,
-          "denominador": 118,
+          "denominador": 127,
           "muestra_suficiente": true
         }
       },
@@ -1931,9 +1931,9 @@
         "not_selected": 38,
         "mediana_dias_hasta_ingreso": 8,
         "tasa_colocacion_30d": {
-          "valor": 14.0,
-          "numerador": 16,
-          "denominador": 114,
+          "valor": 14.8,
+          "numerador": 17,
+          "denominador": 115,
           "muestra_suficiente": true
         }
       },
@@ -2011,8 +2011,8 @@
     "nota": "applications.client_id = 0% cobertura. Vinculación via sent_to (texto libre). Solo variantes de alta confianza fueron normalizadas. Fill Rate NO calculado — sin Headcount solicitado confiable.",
     "cobertura": {
       "apps_con_cliente": 621,
-      "apps_sin_cliente": 339,
-      "pct_cobertura": 64.7
+      "apps_sin_cliente": 346,
+      "pct_cobertura": 64.2
     },
     "normalizacion": {
       "variantes_mapeadas": {
@@ -2033,7 +2033,7 @@
         "total": 75,
         "ultimos_30d": 0,
         "ultimos_60d": 0,
-        "ultimos_90d": 4,
+        "ultimos_90d": 3,
         "activos": 11,
         "working": 45,
         "not_arriving": 18,
@@ -2063,7 +2063,7 @@
         "total": 61,
         "ultimos_30d": 6,
         "ultimos_60d": 11,
-        "ultimos_90d": 15,
+        "ultimos_90d": 12,
         "activos": 15,
         "working": 40,
         "not_arriving": 4,
@@ -2092,7 +2092,7 @@
         ],
         "total": 54,
         "ultimos_30d": 5,
-        "ultimos_60d": 9,
+        "ultimos_60d": 7,
         "ultimos_90d": 14,
         "activos": 16,
         "working": 32,
@@ -2152,7 +2152,7 @@
         ],
         "total": 29,
         "ultimos_30d": 0,
-        "ultimos_60d": 7,
+        "ultimos_60d": 6,
         "ultimos_90d": 17,
         "activos": 10,
         "working": 17,
@@ -2181,8 +2181,8 @@
           "GREATWOLF GURNEE ILLINOIS"
         ],
         "total": 23,
-        "ultimos_30d": 11,
-        "ultimos_60d": 15,
+        "ultimos_30d": 10,
+        "ultimos_60d": 14,
         "ultimos_90d": 23,
         "activos": 11,
         "working": 8,
@@ -2228,7 +2228,7 @@
           "RENAISSANCE MONTGOMERY"
         ],
         "total": 16,
-        "ultimos_30d": 5,
+        "ultimos_30d": 4,
         "ultimos_60d": 6,
         "ultimos_90d": 9,
         "activos": 11,
@@ -2433,12 +2433,12 @@
         "categoria": "housekeeping",
         "ciudad": "Wisconsin Dells",
         "estado_us": "Wisconsin",
-        "total": 116,
-        "activos": 58,
+        "total": 118,
+        "activos": 60,
         "working": 42,
         "not_arriving": 10,
-        "ultimos_30d": 13,
-        "tasa_30d": 43.7
+        "ultimos_30d": 15,
+        "tasa_30d": 43.8
       },
       {
         "job_id": "918c4748-18a1-44d7-8bd8-0a14aedd7aea",
@@ -2485,12 +2485,12 @@
         "categoria": "housekeeping",
         "ciudad": "Gurnee",
         "estado_us": "Illinois",
-        "total": 45,
-        "activos": 33,
+        "total": 47,
+        "activos": 35,
         "working": 8,
         "not_arriving": 4,
-        "ultimos_30d": 22,
-        "tasa_30d": 33.3
+        "ultimos_30d": 23,
+        "tasa_30d": 32.0
       },
       {
         "job_id": "f204e6d8-4322-4b59-88f8-994078850cc4",
@@ -2516,7 +2516,7 @@
         "working": 26,
         "not_arriving": 1,
         "ultimos_30d": 5,
-        "tasa_30d": 57.1
+        "tasa_30d": 58.3
       },
       {
         "job_id": "7218d3bb-2e5b-4a9c-8ffa-41acf188ee29",
@@ -2620,7 +2620,7 @@
         "working": 6,
         "not_arriving": 4,
         "ultimos_30d": 1,
-        "tasa_30d": 26.7
+        "tasa_30d": 25.0
       },
       {
         "job_id": "78f63bd3-8519-41d4-915d-0792e99ca8c7",
@@ -2695,18 +2695,18 @@
     "por_estado": [
       {
         "estado": "Pennsylvania",
-        "total": 247,
-        "activos": 89,
+        "total": 249,
+        "activos": 88,
         "working": 81,
-        "not_arriving": 38,
-        "not_selected": 37,
+        "not_arriving": 39,
+        "not_selected": 38,
         "ciudades_count": 4,
-        "tasa_incorporacion": 51.3
+        "tasa_incorporacion": 50.3
       },
       {
         "estado": "Wisconsin",
-        "total": 153,
-        "activos": 74,
+        "total": 155,
+        "activos": 76,
         "working": 60,
         "not_arriving": 13,
         "not_selected": 6,
@@ -2765,8 +2765,8 @@
       },
       {
         "estado": "Illinois",
-        "total": 45,
-        "activos": 33,
+        "total": 47,
+        "activos": 35,
         "working": 8,
         "not_arriving": 4,
         "not_selected": 0,
@@ -2795,8 +2795,8 @@
       },
       {
         "estado": "Alabama",
-        "total": 35,
-        "activos": 14,
+        "total": 36,
+        "activos": 15,
         "working": 19,
         "not_arriving": 2,
         "not_selected": 0,
@@ -2848,16 +2848,16 @@
       {
         "ciudad": "Mount Pocono",
         "estado": "Pennsylvania",
-        "total": 233,
-        "activos": 80,
+        "total": 235,
+        "activos": 79,
         "working": 79,
-        "not_arriving": 36
+        "not_arriving": 37
       },
       {
         "ciudad": "Wisconsin Dells",
         "estado": "Wisconsin",
-        "total": 153,
-        "activos": 74,
+        "total": 155,
+        "activos": 76,
         "working": 60,
         "not_arriving": 13
       },
@@ -2896,8 +2896,8 @@
       {
         "ciudad": "Gurnee",
         "estado": "Illinois",
-        "total": 45,
-        "activos": 33,
+        "total": 47,
+        "activos": 35,
         "working": 8,
         "not_arriving": 4
       },
@@ -2952,8 +2952,8 @@
       {
         "ciudad": "Montgomery",
         "estado": "Alabama",
-        "total": 12,
-        "activos": 10,
+        "total": 13,
+        "activos": 11,
         "working": 1,
         "not_arriving": 1
       },
@@ -4710,13 +4710,13 @@
   "productividad": {
     "nota": "Productividad y eficiencia por reclutadora y fuente de captación.",
     "kpis_conversion": {
-      "total_aplicantes": 960,
-      "presentados_cliente_total": 719,
-      "pending_decision_sent": 160,
-      "tasa_presentacion_pct": 74.9,
+      "total_aplicantes": 967,
+      "presentados_cliente_total": 722,
+      "pending_decision_sent": 161,
+      "tasa_presentacion_pct": 74.7,
       "incorporados_total": 395,
-      "tasa_incorporacion_pct": 54.9,
-      "tasa_incorporacion_finalizada_pct": 70.7
+      "tasa_incorporacion_pct": 54.7,
+      "tasa_incorporacion_finalizada_pct": 70.4
     },
     "matriz_fuente_reclutadora": {
       "reclutadoras": [
@@ -4749,15 +4749,15 @@
         },
         {
           "fuente": "sin_fuente",
-          "total": 214,
+          "total": 221,
           "por_reclutadora": {
             "Ana Sofia": 7,
             "Director": 1,
-            "Dora": 22,
+            "Dora": 23,
             "Natallia": 10,
-            "Sidivan": 49,
-            "Sin asignar": 38,
-            "Sofia": 87
+            "Sidivan": 50,
+            "Sin asignar": 40,
+            "Sofia": 90
           }
         },
         {
@@ -4805,7 +4805,7 @@
   },
   "apps_anonimas": {
     "nota_privacidad": "Sin datos personales identificables. Registros por aplicante sin nombres de candidatos, contacto ni información sensible del candidato. Campos incluidos: etapa pipeline, cliente, estado, ciudad, reclutadora, fuente, vacante y fechas agregadas.",
-    "total_registros": 960,
+    "total_registros": 967,
     "claves": {
       "e": "etapa",
       "c": "cliente",
@@ -4830,7 +4830,7 @@
       "new",
       "sent"
     ],
-    "fecha_generacion": "2026-12-03",
+    "fecha_generacion": "2026-12-04",
     "registros": [
       {
         "e": "not_selected",
@@ -16173,7 +16173,7 @@
         "fi": null
       },
       {
-        "e": "new",
+        "e": "sent",
         "c": null,
         "st": "Pennsylvania",
         "ci": "Mount Pocono",
@@ -16257,7 +16257,7 @@
         "fi": null
       },
       {
-        "e": "new",
+        "e": "not_selected",
         "c": null,
         "st": "Pennsylvania",
         "ci": "Mount Pocono",
@@ -16269,7 +16269,7 @@
         "fi": null
       },
       {
-        "e": "new",
+        "e": "not_arriving",
         "c": null,
         "st": "Pennsylvania",
         "ci": "Mount Pocono",
@@ -16329,7 +16329,7 @@
         "fi": null
       },
       {
-        "e": "new",
+        "e": "selected",
         "c": null,
         "st": "Pennsylvania",
         "ci": "Mount Pocono",
@@ -16351,6 +16351,90 @@
         "vi": "c0a98c6e-7c66-40fb-b6c3-ff6073852b5e",
         "fc": "2026-12-02",
         "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Illinois",
+        "ci": "Gurnee",
+        "r": "Sofia",
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "85a5e6ba-aba8-4baf-abb1-56a00a9c6dcf",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Wisconsin",
+        "ci": "Wisconsin Dells",
+        "r": "Sofia",
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "c0a98c6e-7c66-40fb-b6c3-ff6073852b5e",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Illinois",
+        "ci": "Gurnee",
+        "r": "Sidivan",
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "85a5e6ba-aba8-4baf-abb1-56a00a9c6dcf",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Alabama",
+        "ci": "Montgomery",
+        "r": "Dora",
+        "f": "sin_fuente",
+        "vt": "KITCHEN: PRE-COOK LINE-COOK",
+        "vi": "53131386-3221-4500-b968-e67e993496ac",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Wisconsin",
+        "ci": "Wisconsin Dells",
+        "r": "Sofia",
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "c0a98c6e-7c66-40fb-b6c3-ff6073852b5e",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Pennsylvania",
+        "ci": "Mount Pocono",
+        "r": null,
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "91e829fa-65b7-492a-9288-54d986bb08a9",
+        "fc": "2026-12-03",
+        "fi": null
+      },
+      {
+        "e": "new",
+        "c": null,
+        "st": "Pennsylvania",
+        "ci": "Mount Pocono",
+        "r": null,
+        "f": "sin_fuente",
+        "vt": "HOUSEKEEPING: ROOM ATTENDANT",
+        "vi": "91e829fa-65b7-492a-9288-54d986bb08a9",
+        "fc": "2026-12-03",
+        "fi": null
       }
     ]
   },
@@ -16364,8 +16448,8 @@
     "aviso_periodo": "AVISO: datos Meta abarcan solo 24 días (2026-09-14 a 2026-10-07). El total '30d' es idéntico al histórico — el período 30d captura todos los datos disponibles.",
     "atribucion": {
       "apps_con_lead_source_meta": 122,
-      "total_apps": 960,
-      "pct_apps_atribuidas": 12.7,
+      "total_apps": 967,
+      "pct_apps_atribuidas": 12.6,
       "nota": "lead_source='meta' ≈ atribución. meta_ad_id individual solo presente en docs recientes (~24%). Sin join confiable app↔campaña."
     },
     "atribucion_capas": {
@@ -16381,7 +16465,7 @@
       "B_apps_canal_meta": {
         "descripcion": "Aplicantes con campo lead_source='meta' en MongoDB (canal de entrada)",
         "total": 122,
-        "pct_del_total": 12.7,
+        "pct_del_total": 12.6,
         "nota_temporal": "Conteo ALL TIME — no filtrado por período. No comparable directamente con leads Meta (capa A) que cubre solo 2026-09-14 a 2026-10-07."
       },
       "C_apps_campana_especifica": {
@@ -16404,7 +16488,7 @@
     },
     "por_periodo": {
       "7d": {
-        "periodo_definicion": "Últimos 7 días (2026-11-26 a 2026-12-03)",
+        "periodo_definicion": "Últimos 7 días (2026-11-27 a 2026-12-04)",
         "gasto": 0,
         "leads": 0,
         "conversaciones": 0,
@@ -16413,7 +16497,7 @@
         "costo_por_conv": null
       },
       "30d": {
-        "periodo_definicion": "Últimos 30 días (2026-11-03 a 2026-12-03)",
+        "periodo_definicion": "Últimos 30 días (2026-11-04 a 2026-12-04)",
         "gasto": 0,
         "leads": 0,
         "conversaciones": 0,
@@ -16422,13 +16506,13 @@
         "costo_por_conv": null
       },
       "60d": {
-        "periodo_definicion": "Últimos 60 días (2026-10-04 a 2026-12-03)",
+        "periodo_definicion": "Últimos 60 días (2026-10-05 a 2026-12-04)",
         "gasto": 362.61,
-        "leads": 2,
-        "conversaciones": 76,
+        "leads": 1,
+        "conversaciones": 75,
         "impresiones": 19906,
-        "cpl": 181.3,
-        "costo_por_conv": 4.77
+        "cpl": 362.61,
+        "costo_por_conv": 4.83
       },
       "hist": {
         "periodo_definicion": "Histórico completo (todos los registros meta_ad_daily disponibles)",
@@ -16441,7 +16525,7 @@
       }
     },
     "periodo_30d": {
-      "periodo_definicion": "Últimos 30 días (2026-11-03 a 2026-12-03)",
+      "periodo_definicion": "Últimos 30 días (2026-11-04 a 2026-12-04)",
       "gasto": 0,
       "leads": 0,
       "conversaciones": 0,
@@ -16651,7 +16735,7 @@
       "apps_con_meta_ad_id": 0,
       "apps_matched_to_campaign": 0,
       "apps_no_match_in_daily": 0,
-      "nota_metodologia": "Join: applications.meta_ad_id → meta_ad_daily.ad_id. Cobertura: 0/960 apps (~0.0% del total). Muestra apps con meta_ad_id verificable — NO infiere gasto por vacante. NO usar para calcular ROI ni CPH por vacante.",
+      "nota_metodologia": "Join: applications.meta_ad_id → meta_ad_daily.ad_id. Cobertura: 0/967 apps (~0.0% del total). Muestra apps con meta_ad_id verificable — NO infiere gasto por vacante. NO usar para calcular ROI ni CPH por vacante.",
       "identificador_faltante": "Para atribución completa: poblar applications.meta_ad_id en TODOS los aplicantes Meta. Campo existe en WorkYa-security. Actualmente solo apps recientes tienen el campo.",
       "por_vacante": []
     }
@@ -16671,9 +16755,9 @@
       {
         "tipo": "nuevo_sin_gestion",
         "label": "Nuevos sin gestión >3d",
-        "total": 28,
+        "total": 27,
         "por_reclutadora": {
-          "Sin asignar": 15,
+          "Sin asignar": 14,
           "Dora": 10,
           "Sidivan": 3
         }
@@ -16681,22 +16765,24 @@
       {
         "tipo": "entrevista_estancada",
         "label": "Entrevistas estancadas >7d sin cambio",
-        "total": 91,
+        "total": 92,
         "por_reclutadora": {
           "Dora": 48,
           "Sofia": 41,
           "Natallia": 1,
-          "Sidivan": 1
+          "Sidivan": 1,
+          "Sin asignar": 1
         }
       },
       {
         "tipo": "enviado_esperando",
         "label": "Enviados esperando >14d sin cambio",
-        "total": 30,
+        "total": 32,
         "por_reclutadora": {
           "Sidivan": 18,
           "Sofia": 6,
           "Dora": 5,
+          "Sin asignar": 2,
           "Director": 1
         }
       },
@@ -16734,21 +16820,21 @@
       {
         "tipo": "sin_fuente",
         "label": "Sin fuente de captación",
-        "total": 179,
+        "total": 183,
         "por_reclutadora": {
-          "Sofia": 75,
-          "Sin asignar": 32,
-          "Sidivan": 32,
-          "Dora": 22,
+          "Sofia": 78,
+          "Sidivan": 33,
+          "Sin asignar": 31,
+          "Dora": 23,
           "Natallia": 10,
           "Ana Sofia": 7,
           "Director": 1
         }
       }
     ],
-    "incidencias_totales": 463,
-    "candidatos_afectados_unicos": 309,
-    "nota_deduplicacion": "Un candidato puede aparecer en múltiples alertas simultáneamente. 'incidencias_totales' (463) = suma de todos los totales. 'candidatos_afectados_unicos' (309) = candidatos distintos en ≥1 alerta. Usar 'incidencias_totales' para carga de trabajo; 'candidatos_afectados_unicos' para alcance de candidatos."
+    "incidencias_totales": 469,
+    "candidatos_afectados_unicos": 313,
+    "nota_deduplicacion": "Un candidato puede aparecer en múltiples alertas simultáneamente. 'incidencias_totales' (469) = suma de todos los totales. 'candidatos_afectados_unicos' (313) = candidatos distintos en ≥1 alerta. Usar 'incidencias_totales' para carga de trabajo; 'candidatos_afectados_unicos' para alcance de candidatos."
   },
   "calidad_datos": {
     "resumen": {
@@ -16764,7 +16850,7 @@
         "label": "Working sin fecha de inicio",
         "count": 2,
         "pct": 0.2,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "critica",
         "metric_impact": "Ingresos working sin started_working_at — no asignables a período",
         "nota": null
@@ -16774,7 +16860,7 @@
         "label": "Fecha de ingreso con stage incompatible",
         "count": 31,
         "pct": 3.2,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "critica",
         "metric_impact": "started_working_at existe pero pipeline_stage ≠ working — inconsistencia",
         "nota": "Por stage actual: {'sent': 18, 'not_arriving': 13}"
@@ -16784,7 +16870,7 @@
         "label": "Fechas futuras en started_working_at",
         "count": 0,
         "pct": 0.0,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "critica",
         "metric_impact": "started_working_at en el futuro — excluidas de métricas temporales",
         "nota": "Probablemente typos (ej: 2026-12-01 en lugar de 2025-12-01)"
@@ -16792,9 +16878,9 @@
       {
         "issue": "motivo_no_seleccionado_vacio",
         "label": "Motivo de no selección vacío",
-        "count": 78,
+        "count": 79,
         "pct": 100.0,
-        "total_base": 78,
+        "total_base": 79,
         "severidad": "critica",
         "metric_impact": "Análisis de causas de rechazo imposible",
         "nota": null
@@ -16802,9 +16888,9 @@
       {
         "issue": "sin_lead_source",
         "label": "Sin fuente de captación",
-        "count": 214,
-        "pct": 22.3,
-        "total_base": 960,
+        "count": 221,
+        "pct": 22.9,
+        "total_base": 967,
         "severidad": "alta",
         "metric_impact": "Analytics de fuentes subestimadas",
         "nota": null
@@ -16814,7 +16900,7 @@
         "label": "Sin reclutadora asignada",
         "count": 21,
         "pct": 2.2,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "alta",
         "metric_impact": "Candidatos no asignados a reclutadora",
         "nota": null
@@ -16824,7 +16910,7 @@
         "label": "Sin job_id",
         "count": 2,
         "pct": 0.2,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "media",
         "metric_impact": "Análisis por vacante imposible para estos candidatos",
         "nota": null
@@ -16832,9 +16918,9 @@
       {
         "issue": "sla_met_nulo",
         "label": "sla_met vacío",
-        "count": 959,
+        "count": 966,
         "pct": 99.9,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "media",
         "metric_impact": "KPI de SLA inutilizable — campo nunca llenado",
         "nota": null
@@ -16842,19 +16928,19 @@
       {
         "issue": "gender_no_normalizado",
         "label": "Género en 8 formatos distintos",
-        "count": 958,
+        "count": 965,
         "pct": 99.8,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "alta",
         "metric_impact": "Reportes de género inconsistentes — múltiples formatos",
-        "nota": "Valores: {'Masculino': 400, 'Femenino': 269, 'male': 130, 'female': 133, 'M': 9, 'F': 14, '[valor_redactado]': 1, 'Prefiero no decir': 2}"
+        "nota": "Valores: {'Masculino': 403, 'Femenino': 273, 'male': 130, 'female': 133, 'M': 9, 'F': 14, '[valor_redactado]': 1, 'Prefiero no decir': 2}"
       },
       {
         "issue": "client_id_vacio",
         "label": "client_id sin cobertura",
-        "count": 960,
+        "count": 967,
         "pct": 100.0,
-        "total_base": 960,
+        "total_base": 967,
         "severidad": "alta",
         "metric_impact": "Vinculación app→cliente depende de sent_to (texto libre, no UUID)",
         "nota": null
@@ -16862,7 +16948,7 @@
       {
         "issue": "legacy_stages_en_history",
         "label": "Etapas legacy (selected/rejected) en stage_history",
-        "count": 21,
+        "count": 22,
         "pct": null,
         "total_base": null,
         "severidad": "baja",
@@ -16909,17 +16995,17 @@
       {
         "check": "gate_sidivan_no_div_zero",
         "passed": true,
-        "nota": "Sidivan: valor=57.1, denominador=21 — sin división por cero"
+        "nota": "Sidivan: valor=46.2, denominador=26 — sin división por cero"
       },
       {
         "check": "gate_sidivan_tasa_en_rango",
         "passed": true,
-        "nota": "Sidivan tasa=57.1 dentro de [0, 100]% (None si muestra insuficiente o cohort vacío)"
+        "nota": "Sidivan tasa=46.2 dentro de [0, 100]% (None si muestra insuficiente o cohort vacío)"
       },
       {
         "check": "gate_sidivan_num_denom_coherente",
         "passed": true,
-        "nota": "Sidivan: numerador=12 <= denominador=21"
+        "nota": "Sidivan: numerador=12 <= denominador=26"
       },
       {
         "check": "aplicantes_usa_created_at",
@@ -16929,7 +17015,7 @@
       {
         "check": "pipeline_activo_solo_stages_activos",
         "passed": true,
-        "nota": "active_apps solo contiene stages: {'contacting', 'sent', 'interview', 'new'}"
+        "nota": "active_apps solo contiene stages: {'sent', 'new', 'contacting', 'interview'}"
       },
       {
         "check": "historico_no_mezclado_con_periodo",
@@ -16949,7 +17035,7 @@
       {
         "check": "gate_alert_30d_lte_stale_30d",
         "passed": true,
-        "nota": "alert_30d=102 <= stale_30d=277 — alertas son subconjunto de estancados"
+        "nota": "alert_30d=102 <= stale_30d=281 — alertas son subconjunto de estancados"
       },
       {
         "check": "gate_stale_tiene_desglose",
@@ -16959,7 +17045,7 @@
       {
         "check": "gate_stale_desglose_correcto",
         "passed": true,
-        "nota": "con_log=102 + fallback=175 == total=277"
+        "nota": "con_log=102 + fallback=179 == total=281"
       },
       {
         "check": "gate_diario_existe",
@@ -17004,7 +17090,7 @@
       {
         "check": "gate_stale_monotono",
         "passed": true,
-        "nota": "Monotónico: 7+d=366 >= 14+d=344 >= 30+d=277"
+        "nota": "Monotónico: 7+d=380 >= 14+d=352 >= 30+d=281"
       },
       {
         "check": "gate_reclutadoras_muestra_campo_existe",
@@ -17029,7 +17115,7 @@
       {
         "check": "gate_3c_diario_fechas_correctas",
         "passed": true,
-        "nota": "diario[0]=2026-11-04 diario[-1]=2026-12-03"
+        "nota": "diario[0]=2026-11-05 diario[-1]=2026-12-04"
       },
       {
         "check": "gate_3c_alertas_incidencias_campo",
@@ -17044,7 +17130,7 @@
       {
         "check": "gate_3c_unicos_lte_incidencias",
         "passed": true,
-        "nota": "candidatos_unicos=309 <= incidencias_totales=463"
+        "nota": "candidatos_unicos=313 <= incidencias_totales=469"
       },
       {
         "check": "gate_3c_meta_periodo_definicion",
@@ -17079,27 +17165,27 @@
       {
         "check": "gate_4a_entregados_formula",
         "passed": true,
-        "nota": "entregados=719 == sent+working+not_arr+not_sel=719"
+        "nota": "entregados=722 == sent+working+not_arr+not_sel=722"
       },
       {
         "check": "gate_4a_entregados_lte_total",
         "passed": true,
-        "nota": "entregados=719 <= total=960"
+        "nota": "entregados=722 <= total=967"
       },
       {
         "check": "gate_4a_incorporados_lte_entregados",
         "passed": true,
-        "nota": "incorporados=395 <= entregados=719"
+        "nota": "incorporados=395 <= entregados=722"
       },
       {
         "check": "gate_4a_tasa_entrega_valid",
         "passed": true,
-        "nota": "tasa_entrega=74.9"
+        "nota": "tasa_entrega=74.7"
       },
       {
         "check": "gate_4a_geo_state_sum",
         "passed": true,
-        "nota": "geo_state_sum=956 == apps_with_job=956"
+        "nota": "geo_state_sum=963 == apps_with_job=963"
       },
       {
         "check": "gate_4a_jerarquia_nonempty",
@@ -17124,7 +17210,7 @@
       {
         "check": "gate_4b_tasa_finalizada_gte_base",
         "passed": true,
-        "nota": "tasa_inc_finalizada=70.7 >= tasa_inc_base=54.9"
+        "nota": "tasa_inc_finalizada=70.4 >= tasa_inc_base=54.7"
       },
       {
         "check": "gate_4b_meta_atrib_por_vacante",
@@ -17134,7 +17220,7 @@
       {
         "check": "gate_4b_pending_sent_eq_stage",
         "passed": true,
-        "nota": "pending_decision_sent=160 == stage_sent_count=160"
+        "nota": "pending_decision_sent=161 == stage_sent_count=161"
       },
       {
         "check": "gate_4b_schema_version",
@@ -17144,47 +17230,47 @@
       {
         "check": "gate_4c_apps_anonimas",
         "passed": true,
-        "nota": "apps_anonimas.registros=960 == apps=960"
+        "nota": "apps_anonimas.registros=967 == apps=967"
       },
       {
         "check": "gate_aging_30_lte_14",
         "passed": true,
-        "nota": "30+d=277 <= 14+d=344"
+        "nota": "30+d=281 <= 14+d=352"
       },
       {
         "check": "gate_aging_14_lte_7",
         "passed": true,
-        "nota": "14+d=344 <= 7+d=366"
+        "nota": "14+d=352 <= 7+d=380"
       },
       {
         "check": "gate_aging_7_lte_active",
         "passed": true,
-        "nota": "7+d=366 <= active=398"
+        "nota": "7+d=380 <= active=402"
       },
       {
         "check": "gate_age_buckets_sum_eq_active",
         "passed": true,
-        "nota": "sum_buckets=398 == active=398"
+        "nota": "sum_buckets=402 == active=402"
       },
       {
         "check": "gate_eligible_60_lte_30",
         "passed": true,
-        "nota": "eligible_60d=724 <= eligible_30d=823"
+        "nota": "eligible_60d=725 <= eligible_30d=834"
       },
       {
         "check": "gate_eligible_30_lte_14",
         "passed": true,
-        "nota": "eligible_30d=823 <= eligible_14d=905"
+        "nota": "eligible_30d=834 <= eligible_14d=916"
       },
       {
         "check": "gate_eligible_14_lte_7",
         "passed": true,
-        "nota": "eligible_14d=905 <= eligible_7d=938"
+        "nota": "eligible_14d=916 <= eligible_7d=943"
       },
       {
         "check": "gate_eligible_7_lte_total",
         "passed": true,
-        "nota": "eligible_7d=938 <= total=960"
+        "nota": "eligible_7d=943 <= total=967"
       },
       {
         "check": "gate_conv_lte_eligible",
@@ -17204,12 +17290,12 @@
       {
         "check": "gate_starts_60_lte_90",
         "passed": true,
-        "nota": "starts_60d=61 <= starts_90d=86"
+        "nota": "starts_60d=61 <= starts_90d=80"
       },
       {
         "check": "gate_starts_90_lte_hist",
         "passed": true,
-        "nota": "starts_90d=86 <= hist=424"
+        "nota": "starts_90d=80 <= hist=424"
       },
       {
         "check": "gate_recruiter_ids_unique",
@@ -17229,27 +17315,27 @@
       {
         "check": "gate_6a_stage_sum_eq_total",
         "passed": true,
-        "nota": "sum(stages)=960 == total_apps=960"
+        "nota": "sum(stages)=967 == total_apps=967"
       },
       {
         "check": "gate_6a_no_unknown_stages",
         "passed": false,
-        "nota": "other_stages=3 apps con pipeline_stage fuera de los 7 estados conocidos"
+        "nota": "other_stages=4 apps con pipeline_stage fuera de los 7 estados conocidos"
       },
       {
         "check": "gate_6a_pipeline_active_sum",
         "passed": true,
-        "nota": "new+contacting+interview+sent=398 == total_activo=398"
+        "nota": "new+contacting+interview+sent=402 == total_activo=402"
       },
       {
         "check": "gate_6a_tasa_colocacion_formula",
         "passed": true,
-        "nota": "recalc=54.9% vs reportado=54.9% (delta=0.00%)"
+        "nota": "recalc=54.7% vs reportado=54.7% (delta=0.00%)"
       },
       {
         "check": "gate_6a_sin_fuente_pct",
         "passed": false,
-        "nota": "ADVERTENCIA DE CALIDAD: sin_fuente=214 (22.3%) — umbral 20% superado; revisar captura de lead_source"
+        "nota": "ADVERTENCIA DE CALIDAD: sin_fuente=221 (22.9%) — umbral 20% superado; revisar captura de lead_source"
       },
       {
         "check": "gate_6a_no_hardcoded_credentials",
